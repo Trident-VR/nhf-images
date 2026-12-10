@@ -308,7 +308,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [207 Pillsbury Doughboy](images/0207.jpg)
 - [208 Stay Puft Marshmallow Man](images/0208.jpg)
 
-## Games (12)
+## Games (17)
 
 - [3 Lopunny](images/0003.jpg)
 - [12 Shadow the Hedgehog](images/0012.jpg)
@@ -322,6 +322,11 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [213 Wreck-It Ralph](images/0213.jpg)
 - [214 Yoshi](images/0214.jpg)
 - [219 King Boo](images/0219.jpg)
+- [220 Bacon Roll Cookie](images/0220.jpg)
+- [221 Black Pudding Cookie](images/0221.jpg)
+- [222 Muscle Cookie](images/0222.jpg)
+- [223 Vemon Dough Cookie](images/0223.jpg)
+- [224 Mold Dough Cookie](images/0224.jpg)
 
 ## Anime (1)
 

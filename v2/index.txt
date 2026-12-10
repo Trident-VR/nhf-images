@@ -217,3 +217,8 @@
 217|Lego Batman|lego movie dc|6|16|400|400|5|5,3
 218|Art the Clown|terrifier horror|5|6|649|768|4|4
 219|King Boo|mario nintendo ghost|3|9|658|768|7|7,4
+220|Bacon Roll Cookie||3|10|690|686|7|7
+221|Black Pudding Cookie||3|11|768|768|7|7
+222|Muscle Cookie||3|12|659|768|7|7
+223|Vemon Dough Cookie||3|13|768|688|7|7
+224|Mold Dough Cookie||3|14|647|768|7|7
