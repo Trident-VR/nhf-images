@@ -152,7 +152,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [245 Cody Maverick](images/0245.jpg)
 - [246 Humphrey](images/0246.jpg)
 
-## Animated movies (37)
+## Animated movies (38)
 
 - [4 Puss in Boots](images/0004.jpg)
 - [6 La Muerte](images/0006.jpg)
@@ -191,6 +191,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [209 Toothless](images/0209.jpg)
 - [216 Rodney Copperbottom](images/0216.jpg)
 - [217 Lego Batman](images/0217.jpg)
+- [247 Flint LockWood](images/0247.jpg)
 
 ## Villains (70)
 
