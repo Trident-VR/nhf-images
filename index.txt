@@ -222,3 +222,12 @@
 222|Muscle Cookie||4|29|659|768
 223|Vemon Dough Cookie||4|30|768|688
 224|Mold Dough Cookie||4|31|647|768
+238|Young Ice King||4|45|740|740
+239|Schnitzel||4|46|432|768
+240|Sergeant Calhoun||4|47|768|768
+241|Celia||4|48|614|768
+242|Howl Pendragon||4|49|736|735
+243|Ramona Flowers||4|50|768|768
+244|Emmet||4|51|690|768
+245|Cody Maverick||4|52|768|768
+246|Humphrey||4|53|685|768

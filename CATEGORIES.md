@@ -75,7 +75,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [204 Sulley](images/0204.jpg)
 - [213 Wreck-It Ralph](images/0213.jpg)
 
-## Cartoons (65)
+## Cartoons (74)
 
 - [2 Loona](images/0002.jpg)
 - [5 Swiper](images/0005.jpg)
@@ -142,6 +142,15 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [198 Professor Utonium](images/0198.jpg)
 - [203 Pink Panther](images/0203.jpg)
 - [215 Zim](images/0215.jpg)
+- [238 Young Ice King](images/0238.jpg)
+- [239 Schnitzel](images/0239.jpg)
+- [240 Sergeant Calhoun](images/0240.jpg)
+- [241 Celia](images/0241.jpg)
+- [242 Howl Pendragon](images/0242.jpg)
+- [243 Ramona Flowers](images/0243.jpg)
+- [244 Emmet](images/0244.jpg)
+- [245 Cody Maverick](images/0245.jpg)
+- [246 Humphrey](images/0246.jpg)
 
 ## Animated movies (37)
 
