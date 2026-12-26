@@ -318,7 +318,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [207 Pillsbury Doughboy](images/0207.jpg)
 - [208 Stay Puft Marshmallow Man](images/0208.jpg)
 
-## Games (29)
+## Games (47)
 
 - [3 Lopunny](images/0003.jpg)
 - [12 Shadow the Hedgehog](images/0012.jpg)
@@ -349,6 +349,24 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [258 Blaidd](images/0258.jpg)
 - [260 Amaterasu](images/0260.jpg)
 - [261 Kirby](images/0261.jpg)
+- [262 Flowery](images/0262.jpg)
+- [263 Pal Percy](images/0263.jpg)
+- [266 V1](images/0266.jpg)
+- [267 Glados](images/0267.jpg)
+- [268 Kinito](images/0268.jpg)
+- [269 Monika](images/0269.jpg)
+- [270 Kratos](images/0270.jpg)
+- [271 Jane Doe](images/0271.jpg)
+- [272 The Snatcher](images/0272.jpg)
+- [273 Pou](images/0273.jpg)
+- [274 Leon Kennedy](images/0274.jpg)
+- [275 Cloud Strife](images/0275.jpg)
+- [276 Magdalene](images/0276.jpg)
+- [277 THE MAVERICK](images/0277.jpg)
+- [278 Steven](images/0278.jpg)
+- [279 Imposter](images/0279.jpg)
+- [280 Ao Oni](images/0280.jpg)
+- [281 Deku Princess](images/0281.jpg)
 
 ## Anime (1)
 
