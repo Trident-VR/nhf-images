@@ -232,3 +232,8 @@
 245|Cody Maverick||4|52|768|768
 246|Humphrey||4|53|685|768
 247|Flint LockWood||4|54|768|768
+248|Eclipse||4|55|368|768
+249|Hero||4|56|318|768
+250|Shelly||4|57|768|768
+251|Jonesy||4|58|360|360
+253|Larry the Cucumber||4|60|510|768
