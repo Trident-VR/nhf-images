@@ -318,7 +318,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [207 Pillsbury Doughboy](images/0207.jpg)
 - [208 Stay Puft Marshmallow Man](images/0208.jpg)
 
-## Games (47)
+## Games (48)
 
 - [3 Lopunny](images/0003.jpg)
 - [12 Shadow the Hedgehog](images/0012.jpg)
@@ -341,6 +341,7 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [249 Hero](images/0249.jpg)
 - [250 Shelly](images/0250.jpg)
 - [251 Jonesy](images/0251.jpg)
+- [252 Donald Trump](images/0252.jpg)
 - [253 Larry the Cucumber](images/0253.jpg)
 - [254 Dyle](images/0254.jpg)
 - [255 Goob](images/0255.jpg)
