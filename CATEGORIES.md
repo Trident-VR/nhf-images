@@ -369,9 +369,19 @@ Pictures stay in `images/` by number. A picture is listed under each category it
 - [280 Ao Oni](images/0280.jpg)
 - [281 Deku Princess](images/0281.jpg)
 
-## Anime (1)
+## Anime (11)
 
 - [3 Lopunny](images/0003.jpg)
+- [282 Rex](images/0282.jpg)
+- [283 Sniper Mask](images/0283.jpg)
+- [284 White Blood Cell](images/0284.jpg)
+- [285 Varka](images/0285.jpg)
+- [286 Dante](images/0286.jpg)
+- [287 Yato](images/0287.jpg)
+- [288 Munin and Hugin](images/0288.jpg)
+- [289 Sebastian](images/0289.jpg)
+- [290 Rengoku](images/0290.jpg)
+- [291 Dazai](images/0291.jpg)
 
 ## Sci-fi (6)
 

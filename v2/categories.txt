@@ -5,5 +5,5 @@
 5|Heroes & comics||5|20
 6|Mascots & weird ones||6|26
 7|Games||7|48
-8|Anime||8|1
+8|Anime||8|11
 9|Sci-fi||9|6
